@@ -123,6 +123,6 @@
 ## Авторы
 
 - Андрей Белик, [@BladeWh1sper](https://github.com/BladeWh1sper)
-- [@KnightParzivalll](https://github.com/KnightParzivalll)
+- Игнат Рябов, [@KnightParzivalll](https://github.com/KnightParzivalll)
 
 Внутри используется [Qiskit](https://github.com/Qiskit/qiskit), © IBM и участники, лицензия Apache 2.0.
